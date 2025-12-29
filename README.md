@@ -11,3 +11,30 @@ Sort reviews by lowest or highest rating
 Responsive design using Bootstrap
 
 Built with React functional components and hooks
+
+Tech Stack
+
+React
+
+Bootstrap 5
+
+JavaScript (ES6)
+
+import 'bootstrap/dist/css/bootstrap.min.css';
+
+Component
+
+ReviewForm.jsx – handles form input, review state, and sorting logic
+
+📌 Notes
+
+Reviews are stored in component state
+
+No backend required
+
+Ideal for learning React forms and state management
+
+📄 License
+
+Free to use for learning and personal projects.
+
